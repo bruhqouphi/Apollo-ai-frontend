@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: apollo-ai-frontend
+    env: static
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./build
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: REACT_APP_API_BASE_URL
+        value: https://apollo-ai-backend-o0ei.onrender.com
